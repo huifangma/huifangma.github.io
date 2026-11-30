@@ -19,16 +19,14 @@ lang_switch_url: /zh/people/
       {% for member in site.data.lab_members.faculty %}
         {% assign member_name = member.name_en | default: "Faculty profile to be added" %}
         <article class="lab-faculty-entry">
-          <a class="lab-faculty-card" href="{{ member.homepage }}" target="_blank" rel="noopener" aria-label="{{ member_name }} — personal homepage">
-          {% if member.photo != "" %}<img class="lab-faculty-photo" src="{{ member.photo | relative_url }}" alt="Photo of {{ member_name }}" loading="lazy">{% endif %}
-          <div class="lab-directory-copy">
-            <p class="lab-directory-role">{{ member.role_en }}</p>
-            <h3>{{ member_name }}</h3>
-            <p class="lab-directory-title">{{ member.title_en }}</p>
-            {% if member.research_en != "" %}<p class="lab-directory-research">{{ member.research_en }}</p>{% endif %}
-            <span class="lab-directory-homepage">Personal homepage ↗</span>
+          <div class="lab-faculty-card">
+            {% if member.photo != "" %}<img class="lab-faculty-photo" src="{{ member.photo | relative_url }}" alt="Photo of {{ member_name }}" loading="lazy">{% endif %}
+            <div class="lab-directory-copy">
+              <h3>{% if member.homepage != "" %}<a class="lab-faculty-name-link" href="{{ member.homepage }}" target="_blank" rel="noopener">{{ member_name }}</a>{% else %}{{ member_name }}{% endif %}</h3>
+              <p class="lab-directory-title">{{ member.title_en }}</p>
+              {% if member.research_en != "" %}<p class="lab-directory-research">{{ member.research_en }}</p>{% endif %}
+            </div>
           </div>
-          </a>
         </article>
       {% endfor %}
     </div>
