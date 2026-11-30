@@ -97,7 +97,7 @@
   "mainEntity": {
     "@type": "Person",
     "name": {% if page.lang == 'zh-CN' %}"马慧芳"{% else %}"Huifang Ma"{% endif %},
-    "alternateName": {% if page.lang == 'zh-CN' %}"Huifang Ma"{% else %}"马慧芳"{% endif %},
+    "alternateName": ["马慧芳", "Huifang Ma", "Ma Huifang", "mahuifang", "huifangma"],
     "url": {{ site.url | jsonify }},
     "image": {{ '/images/huifang-ma.jpg' | prepend: site.url | jsonify }},
     "description": {{ seo_description | jsonify }},
