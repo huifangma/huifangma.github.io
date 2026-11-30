@@ -19,16 +19,16 @@ lang_switch_url: /zh/people/
       {% for member in site.data.lab_members.faculty %}
         {% assign member_name = member.name_en | default: "Faculty profile to be added" %}
         <article class="lab-faculty-entry">
+          <a class="lab-faculty-card" href="{{ member.homepage }}" target="_blank" rel="noopener" aria-label="{{ member_name }} — personal homepage">
+          {% if member.photo != "" %}<img class="lab-faculty-photo" src="{{ member.photo | relative_url }}" alt="Photo of {{ member_name }}" loading="lazy">{% endif %}
           <div class="lab-directory-copy">
             <p class="lab-directory-role">{{ member.role_en }}</p>
             <h3>{{ member_name }}</h3>
             <p class="lab-directory-title">{{ member.title_en }}</p>
             {% if member.research_en != "" %}<p class="lab-directory-research">{{ member.research_en }}</p>{% endif %}
-            <div class="lab-directory-links">
-              {% if member.scholar_url != "" %}<a href="{{ member.scholar_url }}" target="_blank" rel="noopener">Google Scholar ↗</a>{% endif %}
-              {% if member.homepage != "" %}<a href="{{ member.homepage }}" target="_blank" rel="noopener">Personal homepage ↗</a>{% endif %}
-            </div>
+            <span class="lab-directory-homepage">Personal homepage ↗</span>
           </div>
+          </a>
         </article>
       {% endfor %}
     </div>

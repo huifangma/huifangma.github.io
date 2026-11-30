@@ -88,4 +88,27 @@
 {% if site.baidu_site_verification %}
   <meta name="baidu-site-verification" content="{{ site.baidu_site_verification }}" />
 {% endif %}
+{% if page.url == '/' or page.url == '/zh/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | prepend: site.url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "name": {% if page.lang == 'zh-CN' %}"马慧芳"{% else %}"Huifang Ma"{% endif %},
+    "alternateName": {% if page.lang == 'zh-CN' %}"Huifang Ma"{% else %}"马慧芳"{% endif %},
+    "url": {{ site.url | jsonify }},
+    "image": {{ '/images/huifang-ma.jpg' | prepend: site.url | jsonify }},
+    "description": {{ seo_description | jsonify }},
+    "sameAs": [
+      "https://scholar.google.com/citations?user=r4iH7uIAAAAJ",
+      "https://orcid.org/0000-0002-5104-8982",
+      "https://www.scholat.com/mahuifang",
+      "https://jsj.nwnu.edu.cn/2013/0109/c2418a86540/page.htm"
+    ]
+  }
+}
+</script>
+{% endif %}
 <!-- end SEO -->

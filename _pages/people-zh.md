@@ -19,16 +19,16 @@ lang_switch_url: /people/
       {% for member in site.data.lab_members.faculty %}
         {% assign member_name = member.name_zh | default: "教师资料待补充" %}
         <article class="lab-faculty-entry">
+          <a class="lab-faculty-card" href="{{ member.homepage }}" target="_blank" rel="noopener" aria-label="{{ member_name }}的个人主页">
+          {% if member.photo != "" %}<img class="lab-faculty-photo" src="{{ member.photo | relative_url }}" alt="{{ member_name }}的照片" loading="lazy">{% endif %}
           <div class="lab-directory-copy">
             <p class="lab-directory-role">{{ member.role_zh }}</p>
             <h3>{{ member_name }}</h3>
             <p class="lab-directory-title">{{ member.title_zh }}</p>
             {% if member.research_zh != "" %}<p class="lab-directory-research">{{ member.research_zh }}</p>{% endif %}
-            <div class="lab-directory-links">
-              {% if member.scholar_url != "" %}<a href="{{ member.scholar_url }}" target="_blank" rel="noopener">谷歌学术 ↗</a>{% endif %}
-              {% if member.homepage != "" %}<a href="{{ member.homepage }}" target="_blank" rel="noopener">个人主页 ↗</a>{% endif %}
-            </div>
+            <span class="lab-directory-homepage">个人主页 ↗</span>
           </div>
+          </a>
         </article>
       {% endfor %}
     </div>
