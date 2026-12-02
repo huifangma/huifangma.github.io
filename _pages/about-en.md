@@ -30,7 +30,7 @@ I am Huifang Ma, a Professor and Ph.D. Supervisor at the <a href="https://jsj.nw
 
 # 🔥 News
 
-- *Dec. 1, 2026*: Congratulations to lab member Jiyuan Sun on the acceptance of the paper **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** at AAAI 2027!
+- *Dec. 2026*: Congratulations to lab member Jiyuan Sun on the acceptance of the paper **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** at AAAI 2027!
 - *Oct. 2026*: For the 2027 intake, I expect to recruit **6 master's students and 1 Ph.D. student**. Interested students are welcome to get in touch. [View admissions information](#admissions).
 - *Oct. 2026*: Ruijia Zhang received the National Scholarship, and Jiyuan Sun received the First-Class Academic Scholarship. Congratulations to both students!
 
