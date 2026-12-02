@@ -26,7 +26,7 @@ author: zh
 
 # 🔥 最新动态
 
-- *2026.12*：祝贺实验室孙济源同学！他的论文 **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** 被 AAAI 2027 录用。
+- *2026.12*：💐 祝贺实验室孙济源同学！他的论文 **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** 被 AAAI 2027 录用。
 - *2026.10*：2027 年预计招收**硕士研究生 6 名、博士研究生 1 名**，欢迎感兴趣的同学联系。[查看招生要求](#admissions)。
 - *2026.10*：张瑞佳同学获国家奖学金，孙济源同学获一等学业奖学金。祝贺两位同学！
 
