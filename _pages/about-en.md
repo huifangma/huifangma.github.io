@@ -30,8 +30,7 @@ I am Huifang Ma, a Professor and Ph.D. Supervisor at the <a href="https://jsj.nw
 
 # 🔥 News
 
-- *Dec. 2026*: Prof. Huifang Ma received the **Invited Speaker Award** at ICVISP 2026.
-  <img class="home-news-photo" src="{{ '/images/news/icvisp-2026-invited-speaker.jpg' | relative_url }}" alt="Huifang Ma receiving the Invited Speaker Award at ICVISP 2026" loading="lazy" decoding="async">
+- *Dec. 2026*: Received the **Invited Speaker Award** at ICVISP 2026.
 - *Dec. 2026*: 💐 The paper **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** has been accepted to AAAI 2027. Congratulations to Jiyuan Sun!
 - *Oct. 2026*: For the 2027 intake, I expect to recruit **6 master's students and 1 Ph.D. student**. Interested students are welcome to get in touch. [View admissions information](#admissions).
 - *Oct. 2026*: Ruijia Zhang received the National Scholarship, and Jiyuan Sun received the First-Class Academic Scholarship. Congratulations to both students!
