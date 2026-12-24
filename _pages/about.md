@@ -2,7 +2,7 @@
 permalink: /zh/
 title: ""
 excerpt: ""
-description: "马慧芳，西北师范大学人工智能与计算机学院教授、博士生导师，研究方向包括图数据智能计算、生物信息学、人工智能教育和工业智能诊断。"
+description: "马慧芳，西北师范大学人工智能与计算机学院教授、博士生导师，研究方向包括图数据智能计算、AI4SE、生物信息学、人工智能教育和工业智能诊断。"
 author_profile: true
 lang: zh-CN
 author: zh
@@ -19,7 +19,7 @@ author: zh
 
 
 
-我是马慧芳，现任<a href="https://jsj.nwnu.edu.cn/" class="institution-link"><img src="{{ '/images/nwnu-emblem.png' | relative_url }}" class="institution-icon" alt=""><span>西北师范大学人工智能与计算机学院</span></a>教授、博士生导师。我的核心研究方向是**图数据智能计算**，应用领域包括[生物信息学](#bioinformatics)、[人工智能教育](#cognitive-diagnosis)、[智能工业诊断](#industrial-diagnosis)和[其他领域](#graph-modeling)。作为通讯作者，我在国际高水平期刊和会议上发表了多篇论文（例如 [TKDD](https://dl.acm.org/journal/tkdd)、[TGRS](https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/) 和 [AAAI](https://aaai.org/conference/aaai/)），Google Scholar 引用超过[4,600次](https://scholar.google.com/citations?user=r4iH7uIAAAAJ&hl=zh-CN)。我现任 *[Expert Systems with Applications](https://www.sciencedirect.com/journal/expert-systems-with-applications)* 高级编辑。
+我是马慧芳，现任<a href="https://jsj.nwnu.edu.cn/" class="institution-link"><img src="{{ '/images/nwnu-emblem.png' | relative_url }}" class="institution-icon" alt=""><span>西北师范大学人工智能与计算机学院</span></a>教授、博士生导师。我的核心研究方向是**图数据智能计算**，应用领域包括[AI4SE（人工智能赋能软件工程）](#ai4se)、[生物信息学](#bioinformatics)、[人工智能教育](#cognitive-diagnosis)、[智能工业诊断](#industrial-diagnosis)和[其他领域](#graph-modeling)。作为通讯作者，我在国际高水平期刊和会议上发表了多篇论文（例如 [TKDD](https://dl.acm.org/journal/tkdd)、[TGRS](https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/) 和 [AAAI](https://aaai.org/conference/aaai/)），Google Scholar 引用超过[4,600次](https://scholar.google.com/citations?user=r4iH7uIAAAAJ&hl=zh-CN)。我现任 *[Expert Systems with Applications](https://www.sciencedirect.com/journal/expert-systems-with-applications)* 高级编辑。
 
 
 <span class='anchor' id='news'></span>

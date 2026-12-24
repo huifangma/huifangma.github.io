@@ -10,7 +10,7 @@
     {% if publication_rank contains "CCF-A" or publication_rank contains "Q1" or publication_rank contains "1 区" or publication_rank contains "1区" %}{% assign rank_badge_class = " publication-badge-top" %}{% elsif publication_rank contains "Q2" or publication_rank contains "2 区" or publication_rank contains "2区" %}{% assign rank_badge_class = " publication-badge-second" %}{% endif %}
     {% if paper.image != empty %}
     <div id="{{ paper.id }}" class="paper-box publication-featured">
-      <div class="paper-box-image"><div class="publication-image-wrap"><div class="badge{{ rank_badge_class }}">{{ paper.venue | escape }} {{ paper.year }}</div><img src="{{ paper.image | relative_url }}" alt="{% if is_english %}Framework of {{ paper.title_en | escape }}{% else %}{{ paper.title_zh | escape }}的框架图{% endif %}" loading="lazy"></div></div>
+      <div class="paper-box-image"><div class="publication-image-wrap"><div class="badge{{ rank_badge_class }}">{{ paper.venue | escape }}{% if paper.year != empty %} {{ paper.year }}{% endif %}</div><img src="{{ paper.image | relative_url }}" alt="{% if is_english %}Framework of {{ paper.title_en | escape }}{% else %}{{ paper.title_zh | escape }}的框架图{% endif %}" loading="lazy"></div></div>
       <div class="paper-box-text">
         {% include publication-entry.html %}
         {% if paper.paper_url != empty or paper.code_url != empty %}<p class="publication-resource-links">{% if paper.paper_url != empty %}<a href="{{ paper.paper_url | relative_url }}" target="_blank" rel="noopener">[PDF]</a>{% endif %}{% if paper.code_url != empty %}{% if paper.paper_url != empty %} {% endif %}<a href="{{ paper.code_url | escape }}" target="_blank" rel="noopener">{% if is_english %}[Code]{% else %}[代码]{% endif %}</a>{% endif %}</p>{% endif %}
@@ -24,7 +24,7 @@
       {% assign rank_badge_class = "" %}
       {% if publication_rank contains "CCF-A" or publication_rank contains "Q1" or publication_rank contains "1 区" or publication_rank contains "1区" %}{% assign rank_badge_class = " publication-badge-top" %}{% elsif publication_rank contains "Q2" or publication_rank contains "2 区" or publication_rank contains "2区" %}{% assign rank_badge_class = " publication-badge-second" %}{% endif %}
       {% if paper.image == empty %}
-      <li id="{{ paper.id }}" class="publication-item"><span class="publication-badge{{ rank_badge_class }}">{{ paper.venue | escape }} {{ paper.year }}</span> {% include publication-entry.html %}</li>
+      <li id="{{ paper.id }}" class="publication-item"><span class="publication-badge{{ rank_badge_class }}">{{ paper.venue | escape }}{% if paper.year != empty %} {{ paper.year }}{% endif %}</span> {% include publication-entry.html %}</li>
       {% endif %}
       {% endfor %}
     </ul>
