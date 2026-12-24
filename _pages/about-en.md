@@ -30,6 +30,8 @@ I am Huifang Ma, a Professor and Ph.D. Supervisor at the <a href="https://jsj.nw
 
 # 🔥 News
 
+- *Dec. 2026*: 💐 One paper was accepted by JSS.
+- *Dec. 2026*: 💐 One paper was accepted by IST.
 - *Dec. 2026*: 💐 One paper was accepted by IPM.
 - *Oct. 2026*: For the 2027 intake, I expect to recruit **6 master's students and 1 Ph.D. student**. Interested students are welcome to get in touch. [View admissions information](#admissions).
 - *Oct. 2026*: Ruijia Zhang received the National Scholarship, and Jiyuan Sun received the First-Class Academic Scholarship. Congratulations to both students!
