@@ -26,6 +26,7 @@ author: zh
 
 # 🔥 最新动态
 
+- *2026.12*：💐 孙济源同学的论文 **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** 被 AAAI 2027 录用，祝贺！
 - *2026.12*：💐 一篇论文被 JSS 接收。
 - *2026.12*：💐 一篇论文被 IST 接收。
 - *2026.12*：💐 一篇论文被 IPM 接收。

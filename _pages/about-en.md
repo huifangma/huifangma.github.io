@@ -30,6 +30,7 @@ I am Huifang Ma, a Professor and Ph.D. Supervisor at the <a href="https://jsj.nw
 
 # 🔥 News
 
+- *Dec. 2026*: 💐 The paper **“DASH: Dual-Stage Prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification”** has been accepted to AAAI 2027. Congratulations to Jiyuan Sun!
 - *Dec. 2026*: 💐 One paper was accepted by JSS.
 - *Dec. 2026*: 💐 One paper was accepted by IST.
 - *Dec. 2026*: 💐 One paper was accepted by IPM.
