@@ -18,7 +18,6 @@
           "rank": "CCF-B, Q2",
           "authors": "Shuai Yang, Huifang Ma, Yanfu Wu, Rui Bing, Di Zhang",
           "author_names": ["Shuai Yang", "Huifang Ma", "Yanfu Wu", "Rui Bing", "Di Zhang"],
-          "show_all_authors": true,
           "project_url": "",
           "code_url": ""
         },
@@ -34,7 +33,6 @@
           "rank": "CCF-B",
           "authors": "Qingqing Li, Huifang Ma, Yuteng Zhang, Rui Bing, Yongbiao Li",
           "author_names": ["Qingqing Li", "Huifang Ma", "Yuteng Zhang", "Rui Bing", "Yongbiao Li"],
-          "show_all_authors": true,
           "project_url": "",
           "code_url": ""
         }
@@ -237,7 +235,6 @@
           "rank": "",
           "authors": "Hongqiao Wang, Huifang Ma, Ruijia Zhang, Danyang Wang, Zhishen Wei, Rui Bing",
           "author_names": ["Hongqiao Wang", "Huifang Ma", "Ruijia Zhang", "Danyang Wang", "Zhishen Wei", "Rui Bing"],
-          "show_all_authors": true,
           "project_url": "",
           "code_url": ""
         },
