@@ -7,6 +7,21 @@
       "icon": "💻",
       "papers": [
         {
+          "id": "ai4se-02",
+          "title_en": "DSSVul: Debiased Semi-supervised Self-training for Class-Imbalanced Software Vulnerability Detection",
+          "title_zh": "DSSVul：用于类别不平衡软件漏洞检测的去偏半监督自训练方法",
+          "year": "2027",
+          "image": "/images/publications/dssvul-framework.png",
+          "url": "",
+          "paper_url": "",
+          "venue": "IST",
+          "rank": "CCF-B",
+          "authors": "Qingqing Li, Huifang Ma, Yuteng Zhang, Rui Bing, Yongbiao Li",
+          "author_names": ["Qingqing Li", "Huifang Ma", "Yuteng Zhang", "Rui Bing", "Yongbiao Li"],
+          "project_url": "",
+          "code_url": ""
+        },
+        {
           "id": "ai4se-01",
           "title_en": "Hy-LIN: Reconstructing Latent Collaborations for Bug Triage with Dual-Path Graph Learning",
           "title_zh": "Hy-LIN：基于双路径图学习重构潜在协作关系以进行缺陷分派",
@@ -18,21 +33,6 @@
           "rank": "CCF-B, Q2",
           "authors": "Shuai Yang, Huifang Ma, Yanfu Wu, Rui Bing, Di Zhang",
           "author_names": ["Shuai Yang", "Huifang Ma", "Yanfu Wu", "Rui Bing", "Di Zhang"],
-          "project_url": "",
-          "code_url": ""
-        },
-        {
-          "id": "ai4se-02",
-          "title_en": "DSSVul: Debiased Semi-supervised Self-training for Class-Imbalanced Software Vulnerability Detection",
-          "title_zh": "DSSVul：用于类别不平衡软件漏洞检测的去偏半监督自训练方法",
-          "year": "2027",
-          "image": "",
-          "url": "",
-          "paper_url": "",
-          "venue": "IST",
-          "rank": "CCF-B",
-          "authors": "Qingqing Li, Huifang Ma, Yuteng Zhang, Rui Bing, Yongbiao Li",
-          "author_names": ["Qingqing Li", "Huifang Ma", "Yuteng Zhang", "Rui Bing", "Yongbiao Li"],
           "project_url": "",
           "code_url": ""
         }
